@@ -1,6 +1,6 @@
 # VrzzN - Oráculo RPG Solo 
 
-Um aplicativo interativo desenvolvido em **Python** utilizando a biblioteca **Flet**. Este projeto foi criado para auxiliar jogadores de RPG Solo a guiarem suas próprias aventuras de forma rápida, dinâmica e visual, funcionando diretamente no navegador ou como aplicativo desktop.
+Um aplicativo interativo desenvolvido em **Python** utilizando a biblioteca **Flet**. Este projeto foi criado para auxiliar jogadores de RPG Solo a guiarem suas próprias aventuras de forma rápida, dinâmica e visual, principalmente portátil, funcionando diretamente no navegador ou como aplicativo desktop/mobile.
 
 ---
 
