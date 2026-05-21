@@ -1,0 +1,1 @@
+# oraculo-rpg-solo
