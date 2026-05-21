@@ -20,15 +20,13 @@ Se você quiser rodar este Oráculo no seu computador ou fazer modificações no
 1. Certifique-se de ter o **Python** instalado na sua máquina.
 2. Instale a biblioteca **Flet** através do terminal:
    
-bash
-  pip install flet
+pip install flet
   
 Baixe o arquivo oraculo.py deste repositório.
 
 Execute o projeto no modo Web rodando:
 
-bash
-  flet run --web oraculo.py
+flet run --web oraculo.py
 
 ## Créditos e Links
 Este projeto foi desenvolvido com base no ecossistema e ferramentas de RPG do canal Wyrdlands.
